@@ -1,13 +1,13 @@
 const MATERIAIS = [
   {
-    arquivo: '/materiais/Diario-Holos.pdf',
+    arquivo: '/downloads/Diario-Holos.pdf',
     capa: '/img/capa-diario.webp',
     titulo: 'Diário Holos',
     texto: 'Quatro perguntas para terminar o dia por inteiro: corpo, alma, espírito e uma pequena ação. Com 7 páginas para preencher.',
     detalhe: 'PDF · 8 páginas · para imprimir ou escrever no tablet',
   },
   {
-    arquivo: '/materiais/Mapa-Holos.pdf',
+    arquivo: '/downloads/Mapa-Holos.pdf',
     capa: '/img/capa-mapa.webp',
     titulo: 'Meu Mapa Holos',
     texto: 'Uma fotografia de onde você está hoje: o que cuida, o que sente e o que dá sentido à sua vida. Refaça a cada três meses e compare.',
