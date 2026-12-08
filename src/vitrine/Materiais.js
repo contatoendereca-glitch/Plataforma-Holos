@@ -3,8 +3,8 @@ const MATERIAIS = [
     arquivo: '/downloads/Diario-Holos.pdf',
     capa: '/img/capa-diario.webp',
     titulo: 'Diário Holos',
-    texto: 'Quatro perguntas para terminar o dia por inteiro: corpo, alma, espírito e uma pequena ação. Com 7 páginas para preencher.',
-    detalhe: 'PDF · 8 páginas · para imprimir ou escrever no tablet',
+    texto: 'Quatro perguntas para terminar o dia por inteiro: corpo, alma, espírito e uma pequena ação. Com uma página para imprimir quantas vezes quiser.',
+    detalhe: 'PDF · 2 páginas · para imprimir ou escrever no tablet',
   },
   {
     arquivo: '/downloads/Mapa-Holos.pdf',
