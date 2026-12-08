@@ -75,6 +75,7 @@ export default function Layout() {
               <Link to="/sobre">Sobre</Link>
               <Link to="/parceiros">Profissionais Parceiros</Link>
               <Link to="/ao-vivo">Ao vivo e vídeos</Link>
+              <Link to="/materiais">Materiais gratuitos</Link>
               <Link to="/termos">Termos de Uso</Link>
               <Link to="/privacidade">Privacidade</Link>
               <a href="https://instagram.com/psi.fernandalima_" target="_blank" rel="noreferrer">Instagram</a>

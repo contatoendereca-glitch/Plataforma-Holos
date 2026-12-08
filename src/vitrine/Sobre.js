@@ -60,6 +60,10 @@ export default function Sobre() {
           </ul>
         </div>
 
+        <p className="v-pequeno">
+          <Link to="/materiais">Baixe o Diário Holos e o Mapa Holos gratuitamente →</Link>
+        </p>
+
         <h3 className="v-subtitulo-menor">Todos os cursos terão</h3>
         <ul className="v-lista-check v-duas-col-lista">
           {METODOLOGIA.map((m) => (

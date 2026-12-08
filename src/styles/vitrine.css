@@ -476,3 +476,10 @@ a.v-selo-linha:hover { background: var(--creme); }
 .av-convites .v-caixa { display: flex; flex-direction: column; }
 .av-convites .v-botao { margin-top: auto; align-self: flex-start; }
 @media (max-width: 720px) { .av-convites { grid-template-columns: 1fr; } }
+
+/* Materiais para baixar */
+.mt-grade { display: grid; gap: 16px; margin: 8px 0 24px; }
+.mt-item { display: grid; grid-template-columns: 120px 1fr; gap: 20px; align-items: start; }
+.mt-item img { width: 120px; border: 1px solid var(--linha); border-radius: 4px; box-shadow: 0 4px 12px rgba(56,41,31,.08); }
+.mt-item .v-botao { margin-top: 8px; }
+@media (max-width: 520px) { .mt-item { grid-template-columns: 84px 1fr; gap: 14px; } .mt-item img { width: 84px; } }
