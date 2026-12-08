@@ -464,3 +464,15 @@ a.v-selo-linha:hover { background: var(--creme); }
 .v-secundaria .v-form input, .v-secundaria .v-form select, .v-secundaria .v-form textarea { font-family: 'Source Sans 3', 'Source Sans Pro', var(--interface); font-size: 17px; }
 .v-secundaria .v-sobretitulo, .v-secundaria .v-lista-titulo, .v-secundaria .v-selo, .v-secundaria .v-voltar,
 .v-secundaria .v-botao, .v-secundaria .v-link, .v-secundaria button { font-family: var(--interface); }
+
+/* Ao vivo e vídeos */
+.av-lives { list-style: none; display: grid; gap: 12px; padding: 0; }
+.av-videos { display: grid; gap: 24px; margin-bottom: 20px; }
+.av-video { margin: 0; }
+.av-moldura { position: relative; aspect-ratio: 16 / 9; border-radius: 6px; overflow: hidden; border: 1px solid var(--linha); background: var(--fundo-alt); }
+.av-moldura iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.av-video figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: 10px; }
+.av-convites { display: grid; gap: 16px; grid-template-columns: 1fr 1fr; }
+.av-convites .v-caixa { display: flex; flex-direction: column; }
+.av-convites .v-botao { margin-top: auto; align-self: flex-start; }
+@media (max-width: 720px) { .av-convites { grid-template-columns: 1fr; } }

@@ -6,6 +6,7 @@ import Almiah from './Almiah'
 const MENU = [
   { to: '/', rotulo: 'Início', fim: true },
   { to: '/cursos', rotulo: 'Cursos' },
+  { to: '/ao-vivo', rotulo: 'Ao vivo e vídeos' },
   { to: '/sobre', rotulo: 'Sobre' },
   { to: '/parceiros', rotulo: 'Profissionais Parceiros' },
 ]
@@ -73,6 +74,8 @@ export default function Layout() {
               <Link to="/cursos">Cursos</Link>
               <Link to="/sobre">Sobre</Link>
               <Link to="/parceiros">Profissionais Parceiros</Link>
+              <Link to="/ao-vivo">Ao vivo e vídeos</Link>
+              <Link to="/termos">Termos de Uso</Link>
               <Link to="/privacidade">Privacidade</Link>
               <a href="https://instagram.com/psi.fernandalima_" target="_blank" rel="noreferrer">Instagram</a>
               <a href="https://www.youtube.com/@psicanalista.fernandalima" target="_blank" rel="noreferrer">YouTube</a>

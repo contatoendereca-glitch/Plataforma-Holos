@@ -9,6 +9,8 @@ import CursoPagina from './vitrine/CursoPagina'
 import Parceiros from './vitrine/Parceiros'
 import Sobre from './vitrine/Sobre'
 import Privacidade from './vitrine/Privacidade'
+import AoVivo from './vitrine/AoVivo'
+import Termos from './vitrine/Termos'
 import NaoEncontrada from './vitrine/NaoEncontrada'
 import './styles/vitrine.css'
 
@@ -23,6 +25,8 @@ export default function App() {
           <Route path="/parceiros" element={<Parceiros />} />
           <Route path="/sobre" element={<Sobre />} />
           <Route path="/privacidade" element={<Privacidade />} />
+          <Route path="/ao-vivo" element={<AoVivo />} />
+          <Route path="/termos" element={<Termos />} />
           <Route path="/home" element={<Navigate to="/" replace />} />
           <Route path="/profissionais" element={<Navigate to="/parceiros" replace />} />
           <Route path="/seja-profissional" element={<Navigate to="/parceiros" replace />} />
