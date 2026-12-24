@@ -35,7 +35,7 @@ export default function Sobre() {
         <h2 className="v-subtitulo" id="lente-holos">A Lente Holos</h2>
         <p className="v-texto">
           A Lente Holos é a metodologia própria da plataforma. Cada curso olha para o seu tema pelas três frentes,
-          uma de cada vez: o que o corpo mostra, o que a alma reconhece e o que o espírito escolhe. Depois, reúne essas
+          uma de cada vez: o que o corpo mostra, o que a alma reconhece e o que é coerente com a fé. Depois, reúne essas
           perspectivas numa direção prática para a vida.
         </p>
 

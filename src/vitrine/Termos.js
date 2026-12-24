@@ -54,8 +54,8 @@ export default function Termos() {
 
         <h2 className="v-subtitulo">7. Almiah e inteligência artificial</h2>
         <p className="v-texto">
-          A voz da Almiah é gerada por inteligência artificial a partir da voz da Fernanda Lima. Todo o conteúdo que ela
-          apresenta é escrito e revisado por pessoas.
+          A voz da Almiah é gerada por inteligência artificial a partir da voz da Fernanda Lima. O conteúdo
+          dos cursos é criado com apoio de inteligência artificial, sob direção e aprovação de Fernanda Lima.
         </p>
 
         <h2 className="v-subtitulo">8. Seus dados</h2>

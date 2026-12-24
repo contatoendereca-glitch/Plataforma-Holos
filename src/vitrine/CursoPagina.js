@@ -103,7 +103,7 @@ export default function CursoPagina() {
                 </a>
               ) : (
                 <>
-                  <span className="v-botao v-botao-cheio v-botao-inativo" aria-disabled="true">Em breve</span>
+                  <span className="v-botao v-botao-cheio v-botao-inativo" aria-disabled="true">{curso.status}</span>
                   <p className="v-pequeno">Valor e carga horária serão informados no lançamento.</p>
                 </>
               )}

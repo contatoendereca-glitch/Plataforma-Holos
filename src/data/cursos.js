@@ -3,7 +3,8 @@
 // Preços e cargas horárias do catálogo são PROPOSTAS: não aparecem no site.
 //
 // Para ativar a compra de um curso, preencha `kiwify` com o link da Kiwify
-// em LINKS_KIWIFY (no fim deste arquivo). Sem link, o curso aparece como "Em breve".
+// em LINKS_KIWIFY (no fim deste arquivo). Sem link, o curso aparece como "Em breve"
+// (os 12 do lançamento) ou "Em preparação" (os demais).
 
 // As três frentes do catálogo (abas). Integração é apresentada na página Sobre,
 // como parte da metodologia Lente Holos.
@@ -38,7 +39,10 @@ export const INTEGRACAO = {
 }
 
 // Primeiros lançamentos, na ordem de prioridade.
-export const PRIMEIROS = ['I10', 'E01', 'I13', 'C01', 'I06']
+export const PRIMEIROS = ['I10', 'E19', 'I13', 'C01', 'I06']
+
+// Os 12 cursos do lançamento, na ordem dos pares. Os demais aparecem como "Em preparação".
+export const LANCAMENTO = [...PRIMEIROS, 'A01', 'A02', 'A07', 'A11', 'A03', 'A10', 'E01']
 
 // [código, título, resumo]
 const LISTA = [
@@ -109,6 +113,7 @@ const LISTA = [
   ['E16', 'Sabedoria para os Relacionamentos', 'Amor, respeito, comunicação, limites, reciprocidade e princípios bíblicos.'],
   ['E17', 'O Descanso em uma Vida Acelerada', 'Produtividade, descanso, limites, ansiedade, contentamento e confiança.'],
   ['E18', 'Parábolas: Lições para a Vida', 'Contexto dos ensinamentos de Jesus, interpretação, valores e aplicações contemporâneas.'],
+  ['E19', 'A Ordem Invisível da Vida', 'O que a criação, em Gênesis, revela sobre a sua vida: movimento, palavra, contraste, ritmo, semente, imagem e união.'],
   // ── INTEGRAÇÃO
   ['I01', 'Introdução às Terapias Integrativas', 'Integralidade, práticas complementares, autocuidado, evidências, ética e limites de atuação.'],
   ['I02', 'Psicossomática: Corpo e Emoções', 'Relações corpo-mente, estresse, percepção de sintomas, teorias psicossomáticas e limites interpretativos.'],
@@ -136,35 +141,66 @@ const LISTA = [
 
 // Detalhes extras dos cursos que já têm ficha (formato-importacao-cursos).
 const DETALHES = {
-  I10: {
-    subtitulo: 'Corpo, alma e espírito na descoberta de quem somos diante de Deus',
-    apresenta: 'Fernanda Lima, com participação da Almiah',
+  E19: {
+    subtitulo: 'O que a criação, em Gênesis, revela sobre a sua vida',
+    apresenta: 'Almiah, a guia Holos, com abertura da Fernanda Lima',
     descricao: [
-      'Reconheça como sua história, seu corpo e seus condicionamentos participam da construção da identidade. Pela Lente Holos, reflita sobre quem você é diante de Deus e como viver de maneira mais coerente com essa identidade.',
-      'Curso autoral de autoconhecimento da Plataforma Holos. Propõe distinguir identidade, personalidade, papéis sociais e padrões aprendidos, integrando três perspectivas sem confundi-las: neurociência, psicanálise e psicologia, e fé cristã. Oferece instrumentos de auto-observação, discernimento e escolhas conscientes, sem prometer cura ou transformação garantida. O Mapa Holos pessoal sintetiza a aprendizagem.',
-      'É a porta de entrada da plataforma: apresenta os grandes temas da Holos e indica cursos para quem quiser se aprofundar.',
+      'Antes de existir o jardim, já existia uma ordem. Releia a criação do mundo e do ser humano e encontre as marcas que sustentam a vida, inclusive a sua. A Palavra, a neurociência e a psicanálise conversam em cada passo.',
+      'A vida, muitas vezes, a gente vê pelo avesso: nós, pontas soltas, tempo que pareceu perdido. Este curso volta à primeira página da Bíblia, quando a terra ainda era sem forma e vazia, e acompanha a criação até o jardim. No caminho, você encontra Movimento, Palavra, Contraste, Ritmo, Semente, Imagem e União. Cada marca aparece na criação do mundo, na criação do ser humano e no seu dia a dia.',
+      'É uma leitura da Holos, feita com respeito ao texto. No fim, você monta o seu Mapa Holos em forma de jardim e escolhe por onde começar. O curso não promete cura nem transformação garantida.',
     ],
-    paraQuem: 'Adultos cristãos de diferentes tradições e simpatizantes interessados em autoconhecimento, identidade, sentido e coerência entre valores e ações.',
-    paraQuemNao: 'Pessoas que procuram diagnóstico, tratamento, formação clínica ou habilitação profissional. O curso não substitui terapia nem tratamento de saúde.',
+    paraQuem: 'Pessoas adultas, cristãs de qualquer tradição ou interessadas em sabedoria bíblica aplicada à vida.',
+    paraQuemNao: 'Quem procura formação teológica, ensino esotérico, tratamento ou promessa de prosperidade.',
     objetivos: [
-      'Distinguir identidade, personalidade, papéis e condicionamentos.',
-      'Reconhecer sinais corporais, hábitos e respostas emocionais.',
-      'Compreender conceitos introdutórios de Freud e Jung, respeitando suas diferenças.',
-      'Identificar padrões aprendidos sem reduzir a pessoa à sua história.',
-      'Refletir sobre identidade diante de Deus, discernimento e responsabilidade.',
-      'Elaborar um Mapa Holos pessoal e uma ação concreta de integração.',
+      'Localizar as marcas da criação no relato de Gênesis 1 e 2.',
+      'Reconhecer onde cada uma aparece no corpo, na história e na fé.',
+      'Perceber qual delas pede cuidado na sua vida hoje.',
+      'Tomar uma decisão real usando os quatro movimentos: perceber, reconhecer, discernir e agir.',
+      'Montar o seu Mapa Holos e praticar uma ação pequena.',
     ],
-    preRequisitos: 'Nenhum conhecimento técnico prévio. Disponibilidade para reflexão e registro no diário, respeitando limites pessoais.',
+    preRequisitos: 'Não exige conhecimento prévio.',
     modulos: [
       'Boas-vindas',
-      'Quem sou eu? Identidade e construção do eu',
-      'Espírito: identidade diante de Deus',
-      'Corpo: o organismo que aprende e responde',
-      'Alma: história pessoal e condicionamentos (Freud)',
-      'Personalidade: persona, sombra e individuação (Jung)',
-      'Integração: da consciência à ação',
-      'Lente Holos',
-      'Encerramento: meu Mapa Holos pessoal',
+      'Movimento',
+      'Palavra',
+      'Contraste',
+      'Ritmo',
+      'Semente',
+      'Imagem',
+      'Lente Holos: União',
+      'Encerramento',
+    ],
+  },
+  I10: {
+    subtitulo: 'Corpo, alma e espírito na descoberta de quem somos diante de Deus',
+    apresenta: 'Fernanda Lima, em vídeo, e Almiah, a guia Holos',
+    descricao: [
+      'Reconheça como sua história, seu corpo e seus hábitos participam da construção da identidade. Com a Bíblia, a psicanálise e a neurociência, reflita sobre quem você é diante de Deus e escolha um próximo passo coerente com isso.',
+      'Você cumpre muitos papéis, mas se reconhece neles? Neste curso, você percorre uma casa em construção: o terreno, o alicerce, as paredes, a planta, os cômodos, a mesa e a luz. Cada parte ajuda a olhar para uma dimensão da vida.',
+      'A neurociência explica como o corpo aprende e responde. A psicanálise e a psicologia analítica ajudam a escutar a história. A fé cristã fala de dignidade, sentido e pertencimento. As três conversam, sem que uma prove a outra.',
+      'Fernanda conta histórias da própria vida, e a Almiah explica os conceitos e conduz os exercícios. No fim, você monta o seu Mapa Holos e escolhe uma ação possível. O curso não promete cura nem transformação garantida.',
+    ],
+    paraQuem: 'Pessoas adultas, cristãs de qualquer tradição ou interessadas em autoconhecimento com base bíblica.',
+    paraQuemNao: 'Quem procura diagnóstico, tratamento, formação clínica ou habilitação profissional. O curso não substitui terapia nem cuidado de saúde.',
+    objetivos: [
+      'Diferenciar identidade, personalidade, papéis e padrões aprendidos.',
+      'Observar sinais do corpo, hábitos e emoções sem tirar conclusões apressadas.',
+      'Explicar ideias introdutórias de Freud e de Jung, e o que cada um traz.',
+      'Reconhecer um padrão que se repete sem se diagnosticar nem culpar alguém.',
+      'Refletir sobre a identidade diante de Deus a partir do contexto de cada passagem.',
+      'Montar o seu Mapa Holos e praticar uma ação concreta por sete dias.',
+    ],
+    preRequisitos: 'Não exige conhecimento prévio.',
+    modulos: [
+      'Boas-vindas: o terreno',
+      'Quem sou eu? A marcação no terreno',
+      'Espírito: o alicerce',
+      'Corpo: as paredes',
+      'Alma: a planta e a porta fechada (Freud)',
+      'Personalidade: a fachada e os cômodos (Jung)',
+      'Integração: a mesa posta',
+      'Lente Holos: a luz',
+      'Encerramento: a casa habitada',
     ],
   },
 }
@@ -187,6 +223,7 @@ const CAPAS = {
 }
 
 export const STATUS_PADRAO = 'Em breve'
+export const STATUS_PREPARACAO = 'Em preparação'
 
 export const CURSOS = LISTA.map(([codigo, titulo, resumo]) => ({
   codigo,
@@ -198,7 +235,7 @@ export const CURSOS = LISTA.map(([codigo, titulo, resumo]) => ({
   primeiro: PRIMEIROS.includes(codigo),
   introducaoTeorica: INTRODUCAO_TEORICA.includes(codigo),
   kiwify: LINKS_KIWIFY[codigo] || null,
-  status: LINKS_KIWIFY[codigo] ? 'Inscrições abertas' : STATUS_PADRAO,
+  status: LINKS_KIWIFY[codigo] ? 'Inscrições abertas' : LANCAMENTO.includes(codigo) ? STATUS_PADRAO : STATUS_PREPARACAO,
   ...(DETALHES[codigo] || {}),
 }))
 
@@ -210,11 +247,10 @@ export function buscarCaminho(id) {
   return id === INTEGRACAO.id ? INTEGRACAO : CAMINHOS.find((c) => c.id === id)
 }
 
-// Cursos de uma frente: primeiros lançamentos antes, depois pela ordem do catálogo.
+// Cursos de uma frente: os do lançamento antes, na ordem dos pares; depois a ordem do catálogo.
+const ordem = (c) => (LANCAMENTO.includes(c.codigo) ? LANCAMENTO.indexOf(c.codigo) : LANCAMENTO.length)
 export function cursosDaFrente(id) {
-  return CURSOS.filter((c) => c.frentes.includes(id)).sort(
-    (a, b) => Number(b.primeiro) - Number(a.primeiro) || PRIMEIROS.indexOf(a.codigo) - PRIMEIROS.indexOf(b.codigo)
-  )
+  return CURSOS.filter((c) => c.frentes.includes(id)).sort((a, b) => ordem(a) - ordem(b))
 }
 
 export const METODOLOGIA = [
@@ -235,6 +271,6 @@ export const METODOLOGIA = [
 export const PERGUNTAS_DIARIO = [
   ['Corpo', 'O que meu corpo percebeu?'],
   ['Alma', 'O que minha alma reconheceu?'],
-  ['Espírito', 'O que meu espírito escolhe?'],
+  ['Espírito', 'O que é coerente com o que acredito?'],
   ['Integração', 'Qual pequena ação posso realizar?'],
 ]
